@@ -8,3 +8,5 @@ document.querySelectorAll('.toggle-btn').forEach((btn) => {
     btn.textContent = expanded ? 'Weniger anzeigen' : 'Mehr anzeigen';
   });
 });
+
+

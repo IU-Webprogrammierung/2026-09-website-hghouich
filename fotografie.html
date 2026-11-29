@@ -6,14 +6,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fotografie</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preload" href="assets/fonts/Switzer_Complete/Fonts/WEB/fonts/Switzer-Variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/Switzer_Complete/Fonts/WEB/fonts/Switzer-Extrabold.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon-4/favicon.svg" />
     <link rel="shortcut icon" href="assets/images/favicon-4/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicon-4/apple-touch-icon.png" />
-    <link rel="manifest" href="assets/images/favicon-4/web-app-manifest-512x512.png" />
+    <link rel="manifest" href="assets/images/favicon-4/site.webmanifest" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <script src="assets/js/loader.js"></script>
+    <script src="assets/js/loader.js" defer></script>
     <script src="assets/js/fotografie.js" defer></script>
-    <script src="assets/js/theme-toggle.js"></script>
+    <script src="assets/js/theme-toggle.js" defer></script>
 </head>
 
 <body class="page-fotografie">
@@ -44,19 +46,22 @@
         <section role="tabpanel" id="wildlife" aria-labelledby="tab-wildlife">
 
             <div class="hero-photo">
-                <img src="assets/images/Fotografie/wildlife/01.webp" alt="Elefant" width="959" height="647">
+                <img src="assets/images/Fotografie/wildlife/01.webp" alt="Elefant" width="959" height="647"
+                    fetchpriority="high">
             </div>
 
             <div class="photo-image-text">
-                <img src="assets/images/Fotografie/wildlife/02.webp" alt="Tukane" width="389" height="426">
+                <img src="assets/images/Fotografie/wildlife/02.webp" alt="Tukane" width="389" height="426"
+                    loading="lazy">
                 <p>Jedes Tier hat eine Persönlichkeit. Der Tukan mit seinen leuchtenden Farben, der Elefant mit seiner
                     ruhigen Präsenz. Ich versuche genau diesen Moment einzufangen, in dem ein Tier einfach es selbst
                     ist.</p>
             </div>
 
             <div class="photo-couple1">
-                <img src="assets/images/Fotografie/wildlife/03.webp" alt="Krauskopfpelikane" width="477" height="512">
-                <img src="assets/images/Fotografie/wildlife/04-2.jpg" alt="Giraffe" width="312" height="512">
+                <img src="assets/images/Fotografie/wildlife/03.webp" alt="Krauskopfpelikane" width="477" height="512"
+                    loading="lazy">
+                <img src="assets/images/Fotografie/wildlife/04.webp" alt="Giraffe" width="312" height="512">
             </div>
 
             <div class="photo-thumbnails">
@@ -68,22 +73,23 @@
                         data-full="assets/images/Fotografie/wildlife/06.webp">
                     <img src="assets/images/Fotografie/wildlife/large/07.webp" alt="Schneeleopard" width="204"
                         height="180" data-full="assets/images/Fotografie/wildlife/large/07.webp">
-                    <img src="assets/images/Fotografie/wildlife/large/08.webp" alt="Schildkröte"
-                        data-full="assets/images/Fotografie/wildlife//large/08.webp">
+                    <img src="assets/images/Fotografie/wildlife/large/08.webp" alt="Schildkröte" width="204"
+                        height="180" data-full="assets/images/Fotografie/wildlife/large/08.webp">
                     <img src="assets/images/Fotografie/wildlife/large/09.webp" alt="Affe" width="204" height="180"
                         data-full="assets/images/Fotografie/wildlife/large/09.webp">
                 </div>
             </div>
 
             <div class="photo-image-text">
-                <img src="assets/images/Fotografie/wildlife/10.jpg" alt="Clownfisch" width="423" height="521">
+                <img src="assets/images/Fotografie/wildlife/10.webp" alt="Clownfisch" width="423" height="521"
+                    loading="lazy">
                 <p>Intensive Farben, winzige Lebewesen, ein kurzer Moment des Staunens. <br> Mehr braucht es manchmal
                     nicht.</p>
             </div>
 
             <div class="closing-photo">
                 <img src="assets/images/Fotografie/wildlife/11.webp" alt="Fischreiher-Silhouette" width="959"
-                    height="647">
+                    height="647" loading="lazy">
             </div>
 
         </section>
@@ -93,7 +99,7 @@
         <section role="tabpanel" id="architecture" aria-labelledby="tab-architecture" hidden>
 
             <div class="hero-photo">
-                <img src="assets/images/Fotografie/Architecture/12.jpg"
+                <img src="assets/images/Fotografie/Architecture/12.webp"
                     alt="Historisches Gebäude mit roter Fassade und modernem Gerüst unter blauem Himmel" width="959"
                     height="647">
             </div>

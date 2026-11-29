@@ -224,7 +224,7 @@
         position: absolute;
         width: clamp(6.6rem, calc(5rem + 14vw), 20rem);
         height: auto;
-        top: clamp(21rem, 28vw, 24.6rem);
+        top: clamp(22rem, 26vw, 24.6rem);
         left: clamp(12rem, 25vw, 19rem);
     }
 
