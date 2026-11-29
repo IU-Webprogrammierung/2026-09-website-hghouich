@@ -10,13 +10,18 @@
     display: flex;
     align-items: flex-end;
     overflow: hidden;
+      transition: opacity 0.1s ease, visibility 0s linear 0.1s;
 }
+
+
 
 .modal-overlay .modal {
     margin-left: 0;
     margin-top: 0;
     margin-bottom: clamp(3rem, 5vw, 4rem);
 }
+
+
 
 .modal {
     display: flex;
@@ -125,7 +130,7 @@
     .modal-overlay .modal {
         margin-left: 0;
         margin-top: 0;
-        margin-bottom: clamp(3rem, 5vw, 4rem);
+        margin-bottom: clamp(3rem, 5vw, 3.5rem);
     }
 
     .modal {
