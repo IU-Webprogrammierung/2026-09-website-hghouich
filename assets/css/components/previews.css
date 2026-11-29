@@ -5,12 +5,21 @@
   color: var(--primary-color-burnt-peach);
 }
 
+[data-theme="dark"] .page-preview .preview-heading {
+  color: var(--pr-colors);
+}
+
 .page-preview .preview-heading {
   width: min-content;
   line-height: 1.1;
 }
 
+[data-theme="dark"] .projects-cards li a::before {
+  border: 2px solid var(--pr-colors);
+}
+
 @media (min-width: 1024px) and (max-width: 1920px) {
+
   .preview-heading {
     font-family: var(--font-heading-secondary);
     font-size: var(--fs-h3);
@@ -18,15 +27,15 @@
     color: var(--primary-color-burnt-peach);
   }
 
-  
+
   .projects-cards {
     display: grid;
-grid-template-columns: repeat(2, 32rem);
+    grid-template-columns: repeat(2, 32rem);
     list-style: none;
     padding-top: var(--space-6);
     margin: 0;
-        margin-inline: auto;
-        margin-right: 5rem;
+    margin-inline: auto;
+    margin-right: 5rem;
   }
 
 
@@ -35,7 +44,7 @@ grid-template-columns: repeat(2, 32rem);
     display: block;
     width: clamp(16rem, 62vw, 23rem);
     height: auto;
-   margin-left: 2rem;
+    margin-left: 2rem;
     isolation: isolate;
   }
 
@@ -62,14 +71,16 @@ grid-template-columns: repeat(2, 32rem);
 
   }
 
- .page-preview .footer {
+
+
+  .page-preview .footer {
     padding-top: var(--space-20);
   }
 }
 
 @media (min-width: 1024px) and (max-width: 1366px) and (orientation: landscape) {
 
-.page-preview .preview-heading {
+  .page-preview .preview-heading {
     font-size: var(--fs-h3);
   }
 
@@ -84,7 +95,7 @@ grid-template-columns: repeat(2, 32rem);
 
   .projects-cards {
     display: grid;
-grid-template-columns: repeat(2, 32rem);
+    grid-template-columns: repeat(2, 32rem);
     justify-items: start;
     list-style: none;
     padding-top: var(--space-6);
@@ -97,7 +108,7 @@ grid-template-columns: repeat(2, 32rem);
     display: block;
     width: clamp(16rem, 62vw, 23rem);
     height: auto;
-margin-left: 2rem;
+    margin-left: 2rem;
     isolation: isolate;
   }
 
@@ -124,7 +135,7 @@ margin-left: 2rem;
 
   }
 
- .page-preview .footer {
+  .page-preview .footer {
     padding-top: var(--space-20);
   }
 
@@ -132,7 +143,7 @@ margin-left: 2rem;
 
 @media (min-width: 744px) and (max-width: 1023px) {
 
-.page-preview .preview-heading {
+  .page-preview .preview-heading {
     font-size: var(--fs-h3);
   }
 
@@ -187,7 +198,7 @@ margin-left: 2rem;
 
   }
 
- .page-preview .footer {
+  .page-preview .footer {
     padding-top: var(--space-20);
   }
 
