@@ -216,10 +216,10 @@
 
 [data-theme="dark"] {
     --bg-gradient:
-        radial-gradient(ellipse at 8% 20%, #fd806c 0%, transparent 55%),
-        radial-gradient(ellipse at 50% 5%, #e66258 0%, transparent 50%),
-        radial-gradient(ellipse at 5% 100%, #6c1d22 0%, transparent 55%),
-        radial-gradient(ellipse at 100% 100%, #370303 0%, transparent 60%), #de6653;
+       radial-gradient(ellipse at 8% 20%, #f88e7e 0%, transparent 55%), 
+       radial-gradient(ellipse at 50% 5%, #81251e 0%, transparent 50%), 
+       radial-gradient(ellipse at 5% 100%, #6c1d22 0%, transparent 55%),
+        radial-gradient(ellipse at 100% 100%, #370303 0%, transparent 60%), #aa5349;
 
 
     --bg-about:
