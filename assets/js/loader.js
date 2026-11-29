@@ -45,5 +45,19 @@ async function loadComponent(selector, path) {
 }
 
 
+// submit button 
 
+const form = document.querySelector('.page-contact form');
+
+if (form) {
+  const submitBtn = form.querySelector('button[type="submit"]');
+
+  const checkForm = () => {
+    submitBtn.disabled = !form.checkValidity();
+  };
+
+  form.addEventListener('input', checkForm);
+  form.addEventListener('change', checkForm);
+  checkForm();
+}
 
