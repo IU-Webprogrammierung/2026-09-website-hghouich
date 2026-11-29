@@ -86,9 +86,8 @@
     color: var(--bg);
 }
 
-[data-theme="dark"]
-.page-loagh-app h3 {
-color: var(--accent-text);
+[data-theme="dark"] .page-loagh-app h3 {
+    color: var(--accent-text);
 }
 
 .page-loagh-app p {
@@ -96,12 +95,24 @@ color: var(--accent-text);
 }
 
 
-h2 {
+.page-loagh-app h2 {
     font-size: var(--fs-h2);
+    color: var(--primary-color-burnt-peach);
 }
 
-[data-theme="dark"].page-loagh-app h2 {
+[data-theme="dark"] .page-loagh-app .project-concept {
+    font-size: var(--fs-h2);
     color: var(--pr-colors);
+}
+
+[data-theme="dark"] .page-loagh-app .flows {
+    font-size: var(--fs-h2);
+    color: var(--pr-colors);
+}
+
+[data-theme="dark"] .page-loagh-app .scribbles-h h2 {
+    font-size: var(--fs-h2);
+    color: var(--primary-color-burnt-peach);
 }
 
 .reveal {
@@ -697,22 +708,22 @@ h2 {
 @media (min-width: 320px) and (max-width: 743px) {
 
 
-[data-theme="dark"] .page-loagh-app .feature-list strong {
-    font-weight: 600;
-}
+    [data-theme="dark"] .page-loagh-app .feature-list strong {
+        font-weight: 600;
+    }
 
-[data-theme="dark"] .page-loagh-app .usps-list strong {
-    font-weight: 600;
-}
+    [data-theme="dark"] .page-loagh-app .usps-list strong {
+        font-weight: 600;
+    }
 
 
-[data-theme="dark"] .page-loagh-app .feature-list {
-    color: var(--bg);
-}
+    [data-theme="dark"] .page-loagh-app .feature-list {
+        color: var(--bg);
+    }
 
-[data-theme="dark"] .page-loagh-app .usps-list {
-    color: var(--bg);
-}
+    [data-theme="dark"] .page-loagh-app .usps-list {
+        color: var(--bg);
+    }
 
     .loagh-app-slogan {
         padding-bottom: var(--space-8);
