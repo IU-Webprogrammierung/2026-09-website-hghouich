@@ -100,7 +100,7 @@
 
   .discipline:hover,
   .discipline:focus-within {
-    transform: none;
+    transform:none;
   }
 }
 
