@@ -20,6 +20,18 @@
     padding-left: var(--space-1);
 }
 
+[data-theme="dark"] 
+.copyright {
+    color: var(--accent-text);
+}
+
+
+[data-theme="dark"] 
+.copyright-content  {
+    color: var(--accent-text);
+}
+
+
 .copyright-content {
     color: var(--primary-color-brick-ember);
     font-size: var(--fs-caption);
@@ -37,6 +49,16 @@
     padding-top: 0;
     font-size: var(--fs-small)
 }
+[data-theme="dark"] 
+.legal  {
+    color: var(--accent-text);
+}
+
+[data-theme="dark"] 
+.legal-star  {
+    color: var(--accent);
+}
+
 
 .legal-star {
     color: var(--primary-color-burnt-peach);
