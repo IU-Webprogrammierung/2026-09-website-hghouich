@@ -59,10 +59,12 @@
 :root {
     --primary-color-brick-ember: #BD0000;
     --primary-color-burnt-peach: #ef6439;
+    --primary-color-burnt-peach-dark: #ee592c;
     --primary-color-eggshell: #F2EDDC;
     --primary-color-carbon-black: #191919;
     --secondary-color-soft-linen: #b6b5af;
-    --secondary-color-old-lace: (#FFF4E6; transparent 50%; ) --secondary-color-graphite: #3A3938;
+    --secondary-color-old-lace: color-mix(in srgb, #FFF4E6, transparent 50%);
+    --secondary-color-graphite: #3A3938;
     --secondary-color-bright-snow: #F9F9F9;
 }
 
@@ -203,6 +205,63 @@
         radial-gradient(ellipse at 85% 5%, #FFE4DC 0%, transparent 50%),
         radial-gradient(ellipse at 5% 100%, #f7d1d5 0%, transparent 50%),
         #F5C0B8;
+
+    --bg-fotografie: radial-gradient(ellipse at 15% 10%, #ffdbc8 0%, transparent 50%),
+        radial-gradient(ellipse at 85% 5%, #fbdac2 0%, transparent 50%),
+        radial-gradient(ellipse at 5% 100%, #f8c4b9 0%, transparent 50%),
+        #ffd1b9;
+
+}
+
+
+[data-theme="dark"] {
+    --bg-gradient:
+        radial-gradient(ellipse at 8% 20%, #fd806c 0%, transparent 55%),
+        radial-gradient(ellipse at 50% 5%, #e66258 0%, transparent 50%),
+        radial-gradient(ellipse at 5% 100%, #6c1d22 0%, transparent 55%),
+        radial-gradient(ellipse at 100% 100%, #370303 0%, transparent 60%), #de6653;
+
+
+    --bg-about:
+        radial-gradient(ellipse at 8% 20%, #fd806c 0%, transparent 55%),
+        radial-gradient(ellipse at 50% 5%, #e66258 0%, transparent 50%),
+        radial-gradient(ellipse at 5% 100%, #431417 0%, transparent 55%),
+        radial-gradient(ellipse at 100% 100%, #1f0202 0%, transparent 60%), #883528;
+
+    --bg-project:
+        radial-gradient(ellipse at 8% 20%, #ff9b8b 0%, transparent 55%),
+        radial-gradient(ellipse at 50% 5%, #e66258 0%, transparent 50%),
+        radial-gradient(ellipse at 5% 100%, #431417 0%, transparent 55%),
+        radial-gradient(ellipse at 100% 100%, #1f0202 0%, transparent 60%), #883528;
+
+    --bg-contact:
+        radial-gradient(ellipse at 8% 20%, #ffa495 0%, transparent 55%),
+        radial-gradient(ellipse at 50% 5%, #ff847b 0%, transparent 50%),
+        radial-gradient(ellipse at 5% 100%, #ff8990 0%, transparent 55%),
+        radial-gradient(ellipse at 100% 100%, #320606 0%, transparent 60%), #af3f2e;
+
+
+         --bg-fotografie: 
+         radial-gradient(ellipse at 8% 20%, #ffa596 0%, transparent 55%), 
+         radial-gradient(ellipse at 50% 5%, #ff9f98 0%, transparent 50%), 
+         radial-gradient(ellipse at 5% 100%, #ea868c 0%, transparent 50%), 
+         radial-gradient(ellipse at 100% 100%, #631e1e 0%, transparent 60%), #a54e4e
+}
+
+/* light-mode */
+
+.home {
+    background: var(--bg-gradient)
+}
+
+
+body {
+    background: var(--bg-gradient);
+
+}
+
+.page-contact {
+    background: var(--bg-contact);
     background-attachment: scroll;
     min-height: 100vh;
     ;
@@ -213,6 +272,8 @@
     background-attachment: scroll;
     min-height: 100vh;
 }
+
+
 
 .page-fotografie {
     background: var(--bg-fotografie);
@@ -228,6 +289,7 @@
     min-height: 100vh;
     ;
 }
+
 
 html {
     scroll-behavior: smooth;
@@ -267,6 +329,7 @@ main {
 
 
 
+
 @media (min-width: 1024px) and (max-width: 1920px) {
 
 
@@ -274,7 +337,7 @@ main {
         padding-block: 0;
         padding-block: 0;
         margin-top: var(--space-3);
-        margin-right: var(--space-2);
+        margin-right: var(--space-7);
         margin-left: var(--space-7);
     }
 
@@ -307,6 +370,18 @@ main {
         text-decoration: none;
     }
 
+    [data-theme="dark"] .breadcrumb ol {
+        color: var(--accent-text);
+    }
+
+    [data-theme="dark"] .breadcrumb li:not(:last-child)::after {
+        color: var(--pr-colors);
+    }
+
+    [data-theme="dark"] .breadcrumb a {
+        color: var(--pr-colors);
+    }
+
 
     h1 {
         font-family: var(--font-heading-primary);
@@ -317,10 +392,7 @@ main {
         line-height: var(--space-5);
     }
 
-     h1 {
-
-
-     }
+    h1 {}
 
     p {
         font-family: var(--font-body);
@@ -340,7 +412,7 @@ main {
     .wrapper {
         padding-block: 0;
         padding-block: 0;
-        margin-top: var(--space-3);
+        margin-top: var(--space-6);
        padding-inline: var(--space-6);
     }
 
@@ -374,6 +446,17 @@ main {
         text-decoration: none;
     }
 
+    [data-theme="dark"] .breadcrumb ol {
+        color: var(--accent-text);
+    }
+
+    [data-theme="dark"] .breadcrumb li:not(:last-child)::after {
+        color: var(--pr-colors);
+    }
+
+    [data-theme="dark"] .breadcrumb a {
+        color: var(--pr-colors);
+    }
 
     h1 {
         font-family: var(--font-heading-primary);
@@ -436,6 +519,17 @@ main {
         text-decoration: none;
     }
 
+    [data-theme="dark"] .breadcrumb ol {
+        color: var(--accent-text);
+    }
+
+    [data-theme="dark"] .breadcrumb li:not(:last-child)::after {
+        color: var(--pr-colors);
+    }
+
+    [data-theme="dark"] .breadcrumb a {
+        color: var(--pr-colors);
+    }
 
     h1 {
         font-family: var(--font-heading-primary);
@@ -500,6 +594,18 @@ main {
 
     .breadcrumb [aria-current="page"] {
         text-decoration: none;
+    }
+
+    [data-theme="dark"] .breadcrumb ol {
+        color: var(--accent-text);
+    }
+
+    [data-theme="dark"] .breadcrumb li:not(:last-child)::after {
+        color: var(--pr-colors);
+    }
+
+    [data-theme="dark"] .breadcrumb a {
+        color: var(--pr-colors);
     }
 
 
