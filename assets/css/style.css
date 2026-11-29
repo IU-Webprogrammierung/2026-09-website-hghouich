@@ -18,6 +18,7 @@
 @import url('pages/loagh-app.css');
 @import url('pages/fotografie.css');
 @import url('pages/aquarium.css');
+@import url('pages/danke.css');
 
 
 
@@ -191,7 +192,7 @@
     --bg-about:
         radial-gradient(ellipse at 15% 10%, #f6c8bd 0%, transparent 50%),
         radial-gradient(ellipse at 85% 5%, #FFE4DC 0%, transparent 50%),
-        radial-gradient(ellipse at 5% 100%, #fc8a98 0%, transparent 50%),
+        radial-gradient(ellipse at 5% 100%, #f89da8 0%, transparent 50%),
         #F5C0B8;
 
     --bg-project:
@@ -217,7 +218,7 @@
 [data-theme="dark"] {
     --bg-gradient:
        radial-gradient(ellipse at 8% 20%, #f88e7e 0%, transparent 55%), 
-       radial-gradient(ellipse at 50% 5%, #81251e 0%, transparent 50%), 
+       radial-gradient(ellipse at 50% 5%, #d55f55 0%, transparent 50%), 
        radial-gradient(ellipse at 5% 100%, #6c1d22 0%, transparent 55%),
         radial-gradient(ellipse at 100% 100%, #370303 0%, transparent 60%), #aa5349;
 
@@ -317,8 +318,8 @@ main {
 
 .logo {
     margin-top: var(--space-3);
-    width: clamp(7rem, 9vw, 9rem);
-    height: clamp(7rem, 9vw, 9rem);
+    width: clamp(5rem, 9vw, 7rem);
+    height: clamp(5rem, 9vw, 7rem);
 }
 
 
