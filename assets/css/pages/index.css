@@ -224,7 +224,7 @@
         position: absolute;
         width: clamp(6.6rem, calc(5rem + 14vw), 20rem);
         height: auto;
-        top: clamp(22rem, 26.7vw, 26.8rem);
+        top: clamp(21rem, 28vw, 24.6rem);
         left: clamp(12rem, 25vw, 19rem);
     }
 
@@ -389,7 +389,7 @@
      .oval-deco-dark {
         position: absolute;
         width: clamp(11rem, 12vw, 24rem);
-        top: clamp(22rem, 42vw, 22.9rem);
+        top: clamp(20rem, 35vw, 21.4rem);
         left: clamp(12.4rem, 20.33vw, 20rem);
     }
 
@@ -447,7 +447,7 @@
     .oval-deco {
         position: absolute;
         width: clamp(9.5rem, 32vw, 24rem);
-        top: clamp(20rem, 46vw, 20rem);
+        top: clamp(18rem, 46vw, 18.2rem);
         left: clamp(8.8rem, 26vw, 22rem);
     }
 
