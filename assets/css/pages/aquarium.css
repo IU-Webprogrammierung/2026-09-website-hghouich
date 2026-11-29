@@ -1,3 +1,5 @@
+ 
+
 .page-3d h1 {
     color: var(--primary-color-brick-ember);
     padding-top: var(--space-5);
@@ -5,14 +7,21 @@
 
 .page-3d h2 {
     font-family: var(--font-body);
+    color: var(--pr-colors);
 }
+
 
 
 .page-3d h3 {
     font-family: var(--font-body);
-    color: var(--primary-color-carbon-black);
+    color: var(--bg);
 
 }
+
+
+   .page-3d .sketch-n-process  {
+       color: var(--bg);
+    }
 
 .page-3d .model {
     padding: 1rem;
@@ -23,6 +32,15 @@
 
 }
 
+[data-theme="dark"] .page-3d .model {
+    border: 1px solid var(--pr-colors);
+}
+
+[data-theme="dark"] .page-3d main img {
+    border: 1px solid var(--pr-colors);
+}
+
+
 
 .page-3d main p {
     line-height: 1.6;
@@ -32,6 +50,7 @@
     font-weight: 300;
     padding-bottom: var(--space-2);
     margin-right: var(--space-6);
+    color: var(--bg);
 }
 
 
@@ -81,7 +100,7 @@
 
     .page-3d .mittig {
         display: flex;
-        padding: 2rem;
+        padding: 1.5rem;
         background: rgba(225, 216, 195, 0.25);
         backdrop-filter: blur(12px);
         border: 1.5px solid var(--primary-color-burnt-peach);
@@ -94,6 +113,7 @@
         margin-bottom: var(--space-20);
         width: clamp(29rem, 78vw, 57rem);
         height: auto;
+    
     }
 
     .page-3d .sketch-n-process li {
@@ -150,7 +170,6 @@
     .page-3d h3 {
         font-family: var(--font-body);
         font-size: var(--fs-body-lg);
-        color: var(--primary-color-carbon-black);
     }
 
     .page-3d .sketch-image-text img {
@@ -598,7 +617,7 @@
         height: auto;
         justify-self: left;
         margin-top: var(--space-10);
-            
+
     }
 
 }
