@@ -46,7 +46,7 @@
 
 [data-theme="dark"] 
 .home .btn-primary {
-    background: var(--accent);
+    background: var(--primary-color-burnt-peach);
     color: var(--text);
 }
 
@@ -77,8 +77,6 @@
 [data-theme="dark"] .oval-deco {
     display: none;
 }
-
-
 
 
 
@@ -128,19 +126,15 @@
         color: var(--primary-color-brick-ember);
     }
 
-    .oval-deco {
-        position: absolute;
-        width: clamp(11rem, 12vw, 24rem);
-        top: clamp(20.2rem, 38vw, 21.5rem);
-        left: clamp(12.4rem, 20.33vw, 20rem);
-    }
-
+    .oval-deco,
     .oval-deco-dark {
         position: absolute;
         width: clamp(11rem, 12vw, 24rem);
         top: clamp(20.2rem, 38vw, 21.5rem);
         left: clamp(12.4rem, 20.33vw, 20rem);
     }
+
+    
 
     [data-theme="dark"] .oval-deco-dark {
         display: block;
@@ -225,21 +219,16 @@
         font-size: var(--fs-subheading)
     }
 
-    .oval-deco {
-        position: absolute;
-        width: clamp(6.6rem, calc(5rem + 14vw), 20rem);
-        height: auto;
-        top: clamp(22rem, 27vw, 26.7rem);
-        left: clamp(12rem, 25vw, 17.9rem);
-    }
-
+    .oval-deco,
     .oval-deco-dark {
         position: absolute;
         width: clamp(6.6rem, calc(5rem + 14vw), 20rem);
         height: auto;
-        top: clamp(22rem, 27vw, 26.7rem);
-        left: clamp(12rem, 25vw, 17.9rem);
+        top: clamp(22rem, 26.7vw, 26.8rem);
+        left: clamp(12rem, 25vw, 19rem);
     }
+
+ 
 
     [data-theme="dark"] .oval-deco-dark {
         display: block;
@@ -319,19 +308,14 @@
         padding-left: 0;
     }
 
-    .oval-deco {
-        position: absolute;
-        width: clamp(11rem, 12vw, 24rem);
-        top: clamp(20.9rem, 19vw, 21rem);
-        left: clamp(12.6rem, 20.33vw, 20rem);
-    }
-
+    .oval-deco,
     .oval-deco-dark {
         position: absolute;
         width: clamp(11rem, 12vw, 24rem);
         top: clamp(20.9rem, 19vw, 21rem);
         left: clamp(12.6rem, 20.33vw, 20rem);
     }
+
 
 
     [data-theme="dark"] .oval-deco-dark {
@@ -401,19 +385,15 @@
         padding-left: 0;
     }
 
-    .oval-deco {
+    .oval-deco,
+     .oval-deco-dark {
         position: absolute;
         width: clamp(11rem, 12vw, 24rem);
-        top: clamp(20.2rem, 38vw, 21.5rem);
+        top: clamp(22rem, 42vw, 22.9rem);
         left: clamp(12.4rem, 20.33vw, 20rem);
     }
 
-    .oval-deco-dark {
-        position: absolute;
-        width: clamp(11rem, 12vw, 24rem);
-        top: clamp(20.2rem, 38vw, 21.5rem);
-        left: clamp(12.4rem, 20.33vw, 20rem);
-    }
+
 
 
     [data-theme="dark"] .oval-deco-dark {
@@ -463,7 +443,8 @@
         font-size: clamp(1.2rem, 4vw, 2.5rem);
     }
 
-    .oval-deco-dark {
+    .oval-deco-dark,
+    .oval-deco {
         position: absolute;
         width: clamp(9.5rem, 32vw, 24rem);
         top: clamp(20rem, 46vw, 20rem);
