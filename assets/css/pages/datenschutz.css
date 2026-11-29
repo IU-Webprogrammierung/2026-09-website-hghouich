@@ -5,6 +5,52 @@
     padding-top: var(--space-8);
 }
 
+.page-datenschutz main p{
+    max-width: 75ch;
+}
+.page-datenschutz main li{
+    max-width: 75ch;
+}
+
+[data-theme="dark"] .page-datenschutz .heading-arch-2 {
+    display: none;
+}
+
+.page-datenschutz .heading-arch-2-dark {
+    display: none;
+}
+
+[data-theme="dark"] .page-datenschutz .heading-arch-2-dark {
+display: flex;
+}
+
+[data-theme="dark"] .page-datenschutz main p{
+color: var(--bg);
+}
+
+
+[data-theme="dark"] .page-datenschutz h3 {
+    color: var(--pr-colors);
+}
+
+[data-theme="dark"] .page-datenschutz h2 {
+    color: var(--accent-text);
+}
+
+[data-theme="dark"] .page-datenschutz li {
+    color: var(--accent-text);
+}
+
+[data-theme="dark"] .page-datenschutz main a {
+    color: var(--pr-accent);
+}
+
+[data-theme="dark"] .page-datenschutz .breadcrumb a {
+    color: var(--primary-color-brick-ember);
+}
+
+
+
 .page-datenschutz h3 {
     font-family: var(--font-heading-secondary);
     font-weight: 600;
@@ -12,8 +58,6 @@
     margin-bottom: var(--space-4);
     margin-top: var(--space-1);
 }
-
-
 
 .page-datenschutz .heading-container {
     position: relative;
@@ -36,14 +80,24 @@
 
 
 .index-link a {
-    color: var(--primary-color-carbon-blac);
+    color: var(--primary-color-carbon-black);
 }
 
+[data-theme="dark"] 
+.page-datenschutz .index-link a{
+    color: var(--pr-colors);
+}
+
+[data-theme="dark"] 
+.page-datenschutz .mail a{
+    color: var(--pr-colors);
+}
 
 @media (min-width: 1024px) and (max-width: 1920px) {
-      
-    .heading-arch-2 {
-          position: absolute;
+
+    .heading-arch-2,
+    .heading-arch-2-dark {
+        position: absolute;
         width: clamp(21rem, 75vw, 38rem);
         height: auto;
         left: -7%;
@@ -60,7 +114,8 @@
 
 @media (min-width: 744px) and (max-width: 1023px) {
 
-  .heading-arch-2 {
+    .heading-arch-2,
+        .heading-arch-2-dark {
         position: absolute;
         width: clamp(21rem, 75vw, 38rem);
         height: auto;
@@ -79,8 +134,9 @@
 
 @media (min-width: 1024px) and (max-width: 1366px) and (orientation: landscape) {
 
-    .heading-arch-2 {
-         position: absolute;
+    .heading-arch-2, 
+        .heading-arch-2-dark{
+        position: absolute;
         width: clamp(21rem, 75vw, 38rem);
         height: auto;
         left: -10%;
@@ -98,7 +154,8 @@
 @media (min-width: 320px) and (max-width: 743px) {
 
 
-    .heading-arch-2 {
+    .heading-arch-2,
+        .heading-arch-2-dark {
         position: absolute;
         width: clamp(21rem, 65vw, 29rem);
         height: auto;

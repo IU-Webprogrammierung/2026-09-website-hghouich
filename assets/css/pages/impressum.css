@@ -7,6 +7,42 @@ h2 {
     padding-top: var(--space-2);
 }
 
+[data-theme="dark"] .page-impressum h2 {
+    color: var(--primary-color-brick-ember);
+}
+
+[data-theme="dark"] .page-impressum h3 {
+    color: var(--accent-text);
+}
+
+[data-theme="dark"] .page-impressum main p {
+    color: var(--bg);
+}
+
+[data-theme="dark"] .star-point {
+    color: var(--accent);
+}
+
+[data-theme="dark"] .text-group {
+    color: var(--bg);
+}
+
+[data-theme="dark"] .text-group dt {
+    color: var(--bg);
+}
+
+.page-impressum .heading-arch-dark {
+    display: none;
+}
+
+[data-theme="dark"] .page-impressum .heading-arch-dark {
+    display: flex;
+}
+
+[data-theme="dark"] .page-impressum .heading-arch {
+    display: none;
+}
+
 h3 {
     font-family: var(--font-heading-secondary);
     font-weight: 600;
@@ -54,51 +90,54 @@ dd a {
     color: var(--primary-color-brick-ember);
 }
 
-.heading-arch {
+.heading-arch,
+.heading-arch-dark {
     position: absolute;
     width: 25rem;
     height: auto;
     left: 0%;
     padding-top: var(--space-2);
     transform: translateX(-0%);
-  
+
 }
 
 
 @media (min-width: 1024px) and (max-width: 1920px) {
 
 
-    .heading-arch {
+    .heading-arch,
+    .heading-arch-dark {
         position: absolute;
         width: clamp(25rem, 63vw, 30rem);
         height: auto;
     }
 
- 
 
-.heading-i {
-    margin-top: 5rem;
-}
+
+    .heading-i {
+        margin-top: 5rem;
+    }
 
 }
 
 
 @media (min-width: 1024px) and (max-width: 1366px) and (orientation: landscape) {
 
-        .text-group {
+    .text-group {
         gap: clamp(var(--space-2), 5vw, var(--space-5));
     }
 
 
-    .heading-arch {
+    .heading-arch,
+    .heading-arch-dark {
         position: absolute;
         width: clamp(23rem, 43vw, 26rem);
         height: auto;
     }
 
-.heading-i {
-    margin-top: 4rem;
-}
+    .heading-i {
+        margin-top: 4rem;
+    }
 }
 
 
@@ -109,7 +148,8 @@ dd a {
     }
 
 
-    .heading-arch {
+    .heading-arch,
+    .heading-arch-dark {
         position: absolute;
         width: clamp(22rem, 43vw, 25rem);
         height: auto;
@@ -124,13 +164,13 @@ dd a {
 @media (min-width: 320px) and (max-width: 743px) {
 
 
-    .heading-arch {
+    .heading-arch,
+    .heading-arch-dark {
         position: absolute;
         width: clamp(21rem, 55vw, 23rem);
         height: auto;
         margin-top: 0.7rem;
     }
-
 
     .text-group {
         gap: clamp(var(--space-1), 5vw, var(--space-4));
