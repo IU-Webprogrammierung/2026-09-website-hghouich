@@ -178,30 +178,28 @@
 
 /* backgrounds */
 
-.home {
-    background: radial-gradient(ellipse at 15% 10%, #fdc0a4 0%, transparent 50%),
-        radial-gradient(ellipse at 85% 5%, #FFE4DC 0%, transparent 50%),
-        radial-gradient(ellipse at 10% 100%, #ff7a92 0%, transparent 50%),
-        #F5C0B8;
-    background-attachment: fixed;
-    min-height: 100vh;
-    ;
-}
 
-
-
-body {
-    background: radial-gradient(ellipse at 15% 10%, #fdc0a4 0%, transparent 50%),
+:root {
+    --bg-gradient:
+        radial-gradient(ellipse at 15% 10%, #fdc0a4 0%, transparent 50%),
         radial-gradient(ellipse at 85% 5%, #FFE4DC 0%, transparent 50%),
         radial-gradient(ellipse at 5% 100%, #fc8a98 0%, transparent 50%),
         #F5C0B8;
-    background-attachment: scroll;
-    min-height: 100vh;
-    ;
-}
 
-.page-contact {
-    background: radial-gradient(ellipse at 15% 10%, #f6c8bd 0%, transparent 50%),
+    --bg-about:
+        radial-gradient(ellipse at 15% 10%, #f6c8bd 0%, transparent 50%),
+        radial-gradient(ellipse at 85% 5%, #FFE4DC 0%, transparent 50%),
+        radial-gradient(ellipse at 5% 100%, #fc8a98 0%, transparent 50%),
+        #F5C0B8;
+
+    --bg-project:
+        radial-gradient(ellipse at 15% 10%, #f6c8bd 0%, transparent 50%),
+        radial-gradient(ellipse at 85% 5%, #FFE4DC 0%, transparent 50%),
+        radial-gradient(ellipse at 5% 100%, #fbaeb7 0%, transparent 50%),
+        #fbd7d2;
+
+    --bg-contact:
+        radial-gradient(ellipse at 15% 10%, #f6c8bd 0%, transparent 50%),
         radial-gradient(ellipse at 85% 5%, #FFE4DC 0%, transparent 50%),
         radial-gradient(ellipse at 5% 100%, #f7d1d5 0%, transparent 50%),
         #F5C0B8;
@@ -211,20 +209,13 @@ body {
 }
 
 .page-about {
-    background: radial-gradient(ellipse at 15% 10%, #f6c8bd 0%, transparent 50%),
-        radial-gradient(ellipse at 85% 5%, #FFE4DC 0%, transparent 50%),
-        radial-gradient(ellipse at 5% 100%, #fc8a98 0%, transparent 50%),
-        #F5C0B8;
+    background: var(--bg-about);
     background-attachment: scroll;
     min-height: 100vh;
-    ;
 }
 
 .page-fotografie {
-    background: radial-gradient(ellipse at 15% 10%, #ffdbc8 0%, transparent 50%),
-        radial-gradient(ellipse at 85% 5%, #fbdac2 0%, transparent 50%),
-        radial-gradient(ellipse at 5% 100%, #f8c4b9 0%, transparent 50%),
-        #ffd1b9;
+    background: var(--bg-fotografie);
     background-attachment: scroll;
     min-height: 100vh;
     ;
@@ -232,10 +223,7 @@ body {
 
 .page-loagh-app,
 .page-3d {
-    background: radial-gradient(ellipse at 15% 10%, #f6c8bd 0%, transparent 50%),
-        radial-gradient(ellipse at 85% 5%, #FFE4DC 0%, transparent 50%),
-        radial-gradient(ellipse at 5% 100%, #fbaeb7 0%, transparent 50%),
-        #fbd7d2;
+    background: var(--bg-project);
     background-attachment: scroll;
     min-height: 100vh;
     ;
