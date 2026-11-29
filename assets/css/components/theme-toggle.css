@@ -59,12 +59,12 @@
 }
 
 /* dark mode */
-.dark-mode #icon-sun,
-.dark-mode #icon-sun-mobile {
-    display: none;
+[data-theme="dark"] #icon-sun,
+[data-theme="dark"] #icon-sun-mobile {
+  display: none;
 }
 
-.dark-mode #icon-moon,
-.dark-mode #icon-moon-mobile {
-    display: block;
+[data-theme="dark"] #icon-moon,
+[data-theme="dark"] #icon-moon-mobile {
+  display: block;
 }
