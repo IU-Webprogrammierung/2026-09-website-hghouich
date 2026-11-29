@@ -131,6 +131,12 @@ textarea:focus {
 
 }
 
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
 aside h2 {
     position: relative;
     margin: 0;
