@@ -99,7 +99,7 @@
 }
 
 .page-about .btn-primary {
-    background: var(--primary-color-burnt-peach);
+    background: var(--primary-color-brick-ember);
 }
 
 [data-theme="dark"] 
@@ -115,7 +115,7 @@
 
 .page-about .btn-outline {
     background: transparent;
-    border: 1.5px solid var(--primary-color-burnt-peach);
+    border: 1.5px solid var(--primary-color-brick-ember);
 }
 
 .page-about .heading-arch-a-dark {
