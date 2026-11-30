@@ -31,13 +31,15 @@
           <img src="assets/decor-elements/Dark-mode/Desktop/Star 16.2.svg" class="star-tile-dark" aria-hidden="true"
             loading="lazy">
         </li>
-        <li class="discipline">Cross <br> Media</li>
+        <li class="discipline"><button type="button" onclick="openModal('modal-cross-media')">Cross <br> Media</button>
+        </li>
         <li class="tile-deco"> <img src="assets/decor-elements/Desktop/Star 16.svg" class="star-tile"
             aria-hidden="true">
           <img src="assets/decor-elements/Dark-mode/Desktop/Star 16.2.svg" class="star-tile-dark" aria-hidden="true"
             loading="lazy">
         </li>
-        <li class="discipline"> Grafik <br> Design</li>
+        <li class="discipline"><button type="button" onclick="openModal('modal-grafik-design')">Grafik <br>
+            Design</button></li>
         <li class="tile-deco"> <img src="assets/decor-elements/Desktop/Star 16.svg" class="star-tile" aria-hidden="true"
             loading="lazy">
           <img src="assets/decor-elements/Dark-mode/Desktop/Star 16.2.svg" class="star-tile-dark" aria-hidden="true"
@@ -68,7 +70,6 @@
           <div class="modal-header">
             <h1 class="modal-heading">UX/UI Design</h1>
           </div>
-
           <div class="modal-body">
             <p class="preview-text">Vom Scribble bis zum Prototyp. Ich gestalte barrierefreie Erlebnisse, die überzeugen
               und
@@ -76,10 +77,45 @@
             <img class="preview-picture" src="assets/images/uxui/Desktop/Rectangle 85.png" alt="User Experience Mockups"
               loading="lazy">
           </div>
-
           <div class="modal-footer">
             <button class="btn btn-outline" onclick="closeModal('modal-uxui')">Zurück</button>
             <a href="uxui.html" class="btn btn-primary">Projekte ansehen</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-overlay" id="modal-cross-media" hidden>
+        <div class="modal wrapper">
+          <div class="modal-header">
+            <h1 class="modal-heading">Cross Media</h1>
+          </div>
+          <div class="modal-body">
+            <p class="preview-text">Strategie, Print und Digital. Ich denke in Systemen und schaffe Identitäten, die
+              überall funktionieren.</p>
+            <img class="preview-picture" src="assets/images/cross-media-modal.png" alt="Cross Media Mockups"
+              loading="lazy">
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-outline" onclick="closeModal('modal-cross-media')">Zurück</button>
+            <a href="404.html" class="btn btn-primary">Projekte ansehen</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-overlay" id="modal-grafik-design" hidden>
+        <div class="modal wrapper">
+          <div class="modal-header">
+            <h1 class="modal-heading">Cross Media</h1>
+          </div>
+          <div class="modal-body">
+            <p class="preview-text">Typografie, Logo, Layout.
+              Ich entwickle Assets, die Marken eine unverwechselbare Stimme geben.</p>
+            <img class="preview-picture" src="assets/images/grafik-design-modal.png" alt="Grafik Design Mockup"
+              loading="lazy">
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-outline" onclick="closeModal('modal-grafik-design')">Zurück</button>
+            <a href="404.html" class="btn btn-primary">Projekte ansehen</a>
           </div>
         </div>
       </div>
