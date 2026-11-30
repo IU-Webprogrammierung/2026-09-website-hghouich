@@ -239,7 +239,7 @@
         radial-gradient(ellipse at 8% 20%, #ffa495 0%, transparent 55%),
         radial-gradient(ellipse at 50% 5%, #ff847b 0%, transparent 50%),
         radial-gradient(ellipse at 5% 100%, #ff8990 0%, transparent 55%),
-        radial-gradient(ellipse at 100% 100%, #320606 0%, transparent 60%), #af3f2e;
+        radial-gradient(ellipse at 100% 100%, #320606 0%, transparent 60%), #e46a58;
 
 
          --bg-fotografie: 
@@ -393,7 +393,7 @@ main {
         line-height: var(--space-5);
     }
 
-    h1 {}
+  
 
     p {
         font-family: var(--font-body);
