@@ -37,5 +37,5 @@ Use `font-variation-settings` rule to controll axes of variable fonts:
 wght 300.0
 
 Available axes:
-'wght' (range from 300.0 to 700.0
+'wght' (range from 300.0 to 700.0)
 
