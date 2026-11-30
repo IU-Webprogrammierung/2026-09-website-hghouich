@@ -359,7 +359,7 @@
 
 
     .page-fotografie [role="tabpanel"] .hero-thumbnail {
-        width: clamp(20rem, 69vw, 60rem);
+        width: clamp(59rem, 84vw, 60rem);
     }
 
 
