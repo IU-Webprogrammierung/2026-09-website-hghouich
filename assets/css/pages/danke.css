@@ -95,6 +95,16 @@ body.page-danke {
     padding-bottom: 0;
  }
 
+ .page-danke .layout-circles {
+  pointer-events: none;
+  z-index: -1;
+}
+
+.page-danke main {
+  position: relative;
+  z-index: 1;
+}
+
 @media (min-width: 1024px) and (max-width: 1920px) {
 
     .circle-1,
