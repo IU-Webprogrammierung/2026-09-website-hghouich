@@ -88,11 +88,13 @@
 
 .modal-footer .btn-primary {
     background-color: var(--primary-color-burnt-peach);
+    color: var( --primary-color-carbon-black);
 }
 
 [data-theme="dark"]
 .modal-footer .btn-primary{
     background: var(--pr-colors);
+    color: var(--bg);
 }
 
 [data-theme="dark"]
