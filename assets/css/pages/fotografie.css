@@ -23,7 +23,7 @@
         font-family: var(--font-body);
         font-size: var(--fs-body);
         font-weight: 500;
-        color: var(--primary-color-eggshell);
+        color: var(  --secondary-color-graphite);
     }
 
 
@@ -63,14 +63,14 @@
         border-radius: var(--radius-full);
         cursor: pointer;
         background: var(--primary-color-eggshell);
-        color: var(--secondary-color-soft-linen);
+        color: var(  --secondary-color-graphite);
         transition: background 0.2s ease, color 0.2s ease;
     }
 
 
     .page-fotografie [role="tab"][aria-selected="true"] span {
         background: var(--primary-color-burnt-peach);
-        color: var(--primary-color-eggshell);
+        color: var(--secondary-color-bright-snow);
     }
 
 

@@ -14,14 +14,13 @@
 
 .loagh-app-slogan {
     font-weight: 500;
-    color: var(--primary-color-brick-ember);
     padding-top: var(--space-1);
     padding-bottom: var(--space-2);
     margin-bottom: 0;
 }
 
 [data-theme="dark"] .loagh-app-slogan {
-    color: var(--primary-color-brick-ember);
+    color: var(--bg);
 }
 
 .phone-showcase::before {
