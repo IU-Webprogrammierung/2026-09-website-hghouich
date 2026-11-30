@@ -2,7 +2,8 @@
     justify-content: center;
     display: flex;
     font-size: clamp(2rem, calc(3.30rem + 3.00vw), 3rem);
-    margin-top: 10%;
+    margin-top: 4%;
+    margin-bottom: 3rem;
 }
 
 .deine-nachricht {
@@ -27,29 +28,47 @@
 }
 
 .melden {
-    display: flex;
+    display: grid;
     justify-content: center;
     font-size: var(--fs-h3);
     font-weight: 600;
     max-width: none;
     padding-bottom: var(--space-7);
+      text-align: center;
 }
+
 
 
 .page-danke .btn {
-    background-color: var(--primary-color-burnt-peach);
-    display: flex;
-    position: center;
-    width: fit-content;
-    margin: 2rem auto 0;
+  background-color: var(--primary-color-burnt-peach);
+  display: flex;
+  justify-self: center;
+  width: fit-content;
+  margin-bottom: 2rem;
 }
+
+
+body.page-danke {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+.page-danke main {
+   flex: 1;
+  min-height: 0;
+  align-content: center;
+  justify-items: center;
+  row-gap: 1.5rem;
+}
+
 
 .page-danke {
-    height: 100vh;
-    height: 100dvh;
-    overflow: hidden;
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
 }
-
 
 
 .circle-1 {
@@ -67,10 +86,14 @@
 }
 
 
-.page-danke {
-    overflow: hidden;
-    height: 100hv;
+.page-danke p {
+  display: grid;
+  gap: 0.2rem;
 }
+
+.page-danke .footer {
+    padding-bottom: 0;
+ }
 
 @media (min-width: 1024px) and (max-width: 1920px) {
 
@@ -132,7 +155,7 @@
     }
 
     .circle-1 {
-        top: 76%;
+        top: 66%;
     }
 
     .circle-2 {
@@ -142,6 +165,14 @@
     .page-error .copyright {
         display: none;
     }
+
+ .page-danke .footer {
+    padding-bottom: 0;
+ }
+
+ .page-danke .copyright {
+    opacity: 0;
+ }
 
 }
 
@@ -163,45 +194,59 @@
     .circle-2 {
         top: 4%;
     }
+
 }
 
 
-@media (min-width: 471px) and (max-width: 744px) {
+
+@media (min-width: 320px) and (max-width: 743px) {
 
     .circle-1,
     .circle-2 {
-        width: 35%;
+        width: 32%;
         height: auto;
     }
 
     .circle-1 {
-        top: 76%;
+        top: 83%;
 
     }
 
     .circle-2 {
-        top: 34%;
+        top: 32%;
     }
 
 
+.deine-nachricht {
+    display: flex;
+    font-size: clamp(1rem, calc(1rem + 0.69vw), 1.5rem);
+    font-weight: 400;
+    color: var(--primary-color-brick-ember);
+    justify-content: center;
+    max-width: none;
 }
 
-@media (min-width: 320px) and (max-width: 470px) {
+.melden {
+    display: flex;
+    justify-content: center;
+    font-size: var(--fs-subheading);
+    font-weight: 600;
+    max-width: none;
+    padding-bottom: var(--space-7);
+    align-items: center;
+}
 
-    .circle-1,
-    .circle-2 {
-        width: 45%;
-        height: auto;
-    }
+.page-danke main p {
+    margin-bottom: 3rem;
+}
 
-    .circle-1 {
-        top: 79%;
+.page-danke h1 {
+   margin-bottom: 1rem;
+margin-top: 2rem;
+}
 
-    }
-
-    .circle-2 {
-        top: 39%;
-    }
-
+.page-danke .footer {
+    margin-bottom: 3rem;
+}
 
 }
