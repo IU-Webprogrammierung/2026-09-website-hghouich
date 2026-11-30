@@ -11,15 +11,13 @@
     display: none;
 }
 
-[data-theme="dark"]
-.page-contact .heading-arch {
+[data-theme="dark"] .page-contact .heading-arch {
     display: none;
 }
 
-[data-theme="dark"]
-.page-contact .heading-arch-dark {
-display: flex;
-padding-top: 0;
+[data-theme="dark"] .page-contact .heading-arch-dark {
+    display: flex;
+    padding-top: 0;
 }
 
 
@@ -98,7 +96,7 @@ form select {
     font-family: var(--font-body);
     font-size: var(--fs-small);
     width: clamp(15rem, 55vw, 17rem);
-    color: #757575
+    color: var(--primary-color-carbon-black);
 }
 
 form textarea {
@@ -107,6 +105,7 @@ form textarea {
     font-family: var(--font-body);
     font-size: var(--fs-body-caption);
     width: clamp(19rem, 75vw, 27rem);
+    color: var(--primary-color-carbon-black);
 }
 
 input:focus,
@@ -132,9 +131,9 @@ textarea:focus {
 }
 
 .btn:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
-  pointer-events: none;
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
 }
 
 aside h2 {
@@ -205,6 +204,21 @@ aside h2 {
 
 [data-theme="dark"] .page-contact .btn-primary {
     background-color: var(--pr-colors);
+}
+
+.star-point-form {
+    color: var(--primary-color-brick-ember);
+    padding-right: 0.5rem;
+
+}
+
+.form-note {
+    padding-top: 6rem;
+    font-size: var(--fs-caption);
+}
+
+.form-note a {
+    color: var(--primary-color-brick-ember);
 }
 
 @media (min-width: 1024px) and (max-width: 1920px) {
@@ -553,7 +567,7 @@ aside h2 {
 
     .page-contact .contact-grid {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
         column-gap: clamp(var(--space-3), 35vw, var(--space-5));
         align-items: end;
         padding-bottom: var(--space-10);
